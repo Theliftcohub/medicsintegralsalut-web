@@ -7,7 +7,7 @@ Para reconstruirlos en local, desde la raíz del repo:
 
     cat _datos/contenido-web.tgz.part* | tar -xz
 
-Fecha del paquete: 05/10/2026 (tras schema_posts.py y pulir_contenido.py; rama mejoras-menu-paginas-seo).
+Fecha del paquete: 01/01/2027 (correcciones del 30/12/2026: nombres de pacientes, equipo, antigua clínica).
 Para regenerarlo tras cambiar contenido:
 
     tar -cf - src/content public/images public/media | gzip -9 | split -b 9437184 -d -a 2 - _datos/contenido-web.tgz.part

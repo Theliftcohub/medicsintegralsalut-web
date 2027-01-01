@@ -255,12 +255,6 @@
      "t": "Más de {anios} años cuidando",
      "t2": "a pacientes de Girona y la Costa Brava",
      "p": "{equipo} especialistas en un mismo equipo. Operamos en Teknon y Tres Torres."
-    },
-    {
-     "tab": "Resultados",
-     "t": "Resultados naturales",
-     "t2": "que se notan, no se ven",
-     "p": "Más de {count} pacientes nos recomiendan en Google. Tu primera valoración es gratuita."
     }
    ]
   }
@@ -521,12 +515,6 @@
      "t": "Més de {anios} anys cuidant",
      "t2": "pacients de Girona i la Costa Brava",
      "p": "{equipo} especialistes en un mateix equip. Operem a Teknon i Tres Torres."
-    },
-    {
-     "tab": "Resultats",
-     "t": "Resultats naturals",
-     "t2": "que es noten, no es veuen",
-     "p": "Més de {count} pacients ens recomanen a Google. La primera valoració és gratuïta."
     }
    ]
   }
@@ -787,12 +775,6 @@
      "t": "Over {anios} years caring",
      "t2": "for patients from Girona and the Costa Brava",
      "p": "{equipo} specialists in one team. We operate at Teknon and Tres Torres."
-    },
-    {
-     "tab": "Results",
-     "t": "Natural results",
-     "t2": "noticeable, never obvious",
-     "p": "Over {count} patients recommend us on Google. Your first consultation is free."
     }
    ]
   }
@@ -1053,12 +1035,6 @@
      "t": "Plus de {anios} ans à prendre soin",
      "t2": "des patients de Gérone et de la Costa Brava",
      "p": "{equipo} spécialistes dans une même équipe. Nous opérons à Teknon et à Tres Torres."
-    },
-    {
-     "tab": "Résultats",
-     "t": "Des résultats naturels",
-     "t2": "qui se remarquent sans se voir",
-     "p": "Plus de {count} patients nous recommandent sur Google. Votre première consultation est gratuite."
     }
    ]
   }
@@ -1319,12 +1295,6 @@
      "t": "Более {anios} лет заботимся",
      "t2": "о пациентах из Жироны и Коста-Бравы",
      "p": "{equipo} специалистов в одной команде. Оперируем в клиниках Teknon и Tres Torres."
-    },
-    {
-     "tab": "Результаты",
-     "t": "Естественный результат",
-     "t2": "заметен результат, а не вмешательство",
-     "p": "Более {count} пациентов рекомендуют нас в Google. Первая консультация бесплатна."
     }
    ]
   }
@@ -1585,12 +1555,6 @@
      "t": "Понад {anios} років піклуємося",
      "t2": "про пацієнтів з Жирони та Коста-Брави",
      "p": "{equipo} фахівців в одній команді. Оперуємо в клініках Teknon і Tres Torres."
-    },
-    {
-     "tab": "Результати",
-     "t": "Природний результат",
-     "t2": "помітний результат, а не втручання",
-     "p": "Понад {count} пацієнтів рекомендують нас у Google. Перша консультація безкоштовна."
     }
    ]
   }

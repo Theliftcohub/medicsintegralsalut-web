@@ -75,7 +75,8 @@ html.pl-cv-off .pl-home>section{content-visibility:visible}
 .pl-hs-tab.on .pl-hs-bar i{transform:scaleX(.04)}
 .pl-hs-run .pl-hs-tab.on .pl-hs-bar i{animation:pl-hs-barra 6.5s linear forwards}
 @keyframes pl-hs-barra{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.pl-hs-parado .pl-hs-tab.on .pl-hs-bar i,.pl-hs-fuera .pl-hs-tab.on .pl-hs-bar i,.pl-hs-nav:hover .pl-hs-tab.on .pl-hs-bar i,.pl-hs-nav:focus-within .pl-hs-tab.on .pl-hs-bar i{animation-play-state:paused}
+.pl-hs-parado .pl-hs-tab.on .pl-hs-bar i,.pl-hs-fuera .pl-hs-tab.on .pl-hs-bar i,.pl-hs-nav:focus-within .pl-hs-tab.on .pl-hs-bar i{animation-play-state:paused}
+@media (hover:hover){.pl-hs-nav:hover .pl-hs-tab.on .pl-hs-bar i{animation-play-state:paused}}
 .pl-hs-tab b{font-size:11px;font-weight:700;letter-spacing:.18em}
 .pl-hs-lab{font-size:13.5px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pl-hs-pausa{position:relative;flex:0 0 auto;width:40px;height:40px;margin-bottom:-4px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;transition:border-color .2s}

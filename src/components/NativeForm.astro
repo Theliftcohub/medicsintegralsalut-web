@@ -39,6 +39,7 @@ const preview = (import.meta.env.PUBLIC_ENTORNO ?? 'preview') === 'preview';
       ? <label class="mp-check"><input type="checkbox" name={f.name} value="1" required={f.required} /><span set:html={f.labelHtml} /></label>
       : <label class="mp-field"><span class="sr">{f.placeholder}</span><input type={f.type} name={f.name} placeholder={f.placeholder} required={f.required} maxlength="400" autocomplete={f.autocomplete} /></label>)}
   <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+  <div class="cf-turnstile" data-sitekey="0x4AAAAAAFm_rh__VE2M6T9d" data-appearance="always" data-size="flexible" data-theme="light" data-language={lang}></div>
   <button type="submit" class={btnClass} disabled={preview}>{btnSpan ? <span>{form.submit}</span> : <><Icon name="calendar" />{form.submit}</>}</button>
 </form>
 <script is:inline>
@@ -49,5 +50,10 @@ const preview = (import.meta.env.PUBLIC_ENTORNO ?? 'preview') === 'preview';
   try{sessionStorage.setItem('mis-attr',JSON.stringify(s))}catch(e){}
   document.querySelectorAll('input[data-attr]').forEach(function(i){if(s[i.dataset.attr])i.value=s[i.dataset.attr]});
   document.querySelectorAll('form[data-form]').forEach(function(f){if(f.dataset.dl)return;f.dataset.dl=1;f.addEventListener('submit',function(){
-    window.dataLayer=window.dataLayer||[];dataLayer.push({event:'form_submit',form_name:f.dataset.form,page_path:location.pathname});});});})();
+    window.dataLayer=window.dataLayer||[];dataLayer.push({event:'form_submit',form_name:f.dataset.form,page_path:location.pathname});});});
+  // Turnstile diferido: una sola vez por página, cuando un formulario con widget se acerca a la pantalla o al primer gesto.
+  if(document.querySelector('.cf-turnstile')&&!window.__tsInit){window.__tsInit=1;var ok=false;function cargar(){if(ok)return;ok=true;var j=document.createElement('script');j.src='https://challenges.cloudflare.com/turnstile/v0/api.js';j.async=true;j.defer=true;document.head.appendChild(j);}
+    ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,cargar,{once:true,passive:true})});
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es.some(function(x){return x.isIntersecting})){cargar();io.disconnect();}},{rootMargin:'600px'});document.querySelectorAll('.cf-turnstile').forEach(function(w){io.observe(w)});}else cargar();}
+  })();
 </script>

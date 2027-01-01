@@ -17,3 +17,4 @@ img{max-width:100%;height:auto}
 .mpost{overflow-x:clip}
 @media(max-width:900px){.mpost-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.mpost-grid{grid-template-columns:1fr}}
+.cf-turnstile{min-height:65px;margin:12px 0 4px}
